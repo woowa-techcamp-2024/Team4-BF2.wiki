@@ -1,3 +1,5 @@
+## 메인
+
 ## 테크 스펙
 
-link:Tech spec[**Tech Spec**]
+- [[테크 스펙]]
