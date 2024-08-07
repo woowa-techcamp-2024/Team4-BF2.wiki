@@ -6,6 +6,12 @@
     - drop table & create table
     - load csv
 
+- 더미데이터 넣는 동안 몇초의 시간 소요
+- 로그에서 init.sql 다음으로 mysql 이 제대로 켜졌는지 확인
+
+![image](https://github.com/user-attachments/assets/71c0221b-8286-47ee-9af4-5270caac4689)
+
+
 # docker mysql 접속
 <img width="429" alt="image" src="https://github.com/user-attachments/assets/7bf090d9-dab3-4bf2-8b28-4297ac260fe7">
 
