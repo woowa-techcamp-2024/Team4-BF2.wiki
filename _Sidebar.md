@@ -1,3 +1,3 @@
 ## 테크 스펙
 
-link:Tech spec[**Tech Spec**] 
+link:Tech spec[**Tech Spec**]
