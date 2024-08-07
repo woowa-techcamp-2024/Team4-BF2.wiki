@@ -1,3 +1,6 @@
+# 초기 세팅
+- slack 방에 공유된 local 파일 압축 풀어서 프로젝트 폴더에 둡니다
+
 # docker 실행
 - /local 폴더 이동
 - docker-compose up -d
