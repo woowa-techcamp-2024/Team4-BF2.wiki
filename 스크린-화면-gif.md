@@ -1,0 +1,6 @@
+![BFF-검색화면](https://github.com/user-attachments/assets/2985ced5-7a6f-413f-8b30-25f5928d15dd)
+![BFF-지역검색](https://github.com/user-attachments/assets/0dd653ef-d011-4815-aebf-45a4bf8a8bc3)
+![BFF-무한스크롤](https://github.com/user-attachments/assets/55051dc7-0949-46e3-9aee-40237c6feac3)
+![BFF-인기검색어](https://github.com/user-attachments/assets/60f52ef4-82f2-46da-a685-3b7902332dd8)
+![BFF-가게등록](https://github.com/user-attachments/assets/08c48542-d702-4eba-8c36-f39ad5060a3c)
+![BFF-메뉴등록](https://github.com/user-attachments/assets/b5b3d265-c5db-4919-b6b1-38d856873513)
